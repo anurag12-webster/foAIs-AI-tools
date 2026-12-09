@@ -186,3 +186,8 @@ Welcome to foAIs Toolbox, a curated collection of AI tools and resources to supe
 | Mayday        | Get help with common computer tasks                          | [Website](https://mayday.am/)               |
 | Hypotenuse AI | Automate repetitive tasks and processes                      | [Website](https://hypotenuse.ai/)           |
 | Scalenut      | Write marketing copy, blog posts, and social media content   | [Website](https://www.scalenut.com/)        |
+
+
+### Audio Transcription
+
+- [Record to Notes](https://recordtonotes.com/) — Transcribe audio and video to text in your browser, with free on-device processing.

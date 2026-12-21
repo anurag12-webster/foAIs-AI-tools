@@ -186,3 +186,4 @@ Welcome to foAIs Toolbox, a curated collection of AI tools and resources to supe
 | Mayday        | Get help with common computer tasks                          | [Website](https://mayday.am/)               |
 | Hypotenuse AI | Automate repetitive tasks and processes                      | [Website](https://hypotenuse.ai/)           |
 | Scalenut      | Write marketing copy, blog posts, and social media content   | [Website](https://www.scalenut.com/)        |
+| ReMynd | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | [remyndai.com](https://remyndai.com) |

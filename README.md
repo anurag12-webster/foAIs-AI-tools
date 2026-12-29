@@ -169,6 +169,7 @@ Welcome to foAIs Toolbox, a curated collection of AI tools and resources to supe
 | VReel         | Enhance footage with professional-quality effects            | [Website](https://predis.ai/instagram-reels-maker/) |
 | Moovly        | Create animated videos and multimedia content                | [Website](https://www.moovly.com/)          |
 | Animoto       | Transform photos and video clips into professional videos    | [Website](https://animoto.com/)             |
+| LobbyClip | Turn two photos of friends, couples or pets into AI hotel-lobby duo videos; free layout preview and paid 480p/720p MP4 generation | [Website](https://www.lobbyclip.com/) |
 | Invideo       | Create video content with AI-powered tools                   | [Website](https://invideo.io/)              |
 | Descript      | Edit video footage with AI-powered transcription and editing | [Website](https://www.descript.com/)        |
 | Veed.io       | Edit video footage online with user-friendly interface       | [Website](https://www.veed.io/)             |

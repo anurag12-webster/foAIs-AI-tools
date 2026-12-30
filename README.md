@@ -188,3 +188,4 @@ Welcome to foAIs Toolbox, a curated collection of AI tools and resources to supe
 | Mayday        | Get help with common computer tasks                          | [Website](https://mayday.am/)               |
 | Hypotenuse AI | Automate repetitive tasks and processes                      | [Website](https://hypotenuse.ai/)           |
 | Scalenut      | Write marketing copy, blog posts, and social media content   | [Website](https://www.scalenut.com/)        |
+| Health Vietnam | 60 browser-private clinical tools, 52 health quizzes, and zero-auth remote MCP reference (Zero-PHI) | [GitHub](https://github.com/healthvietnam/healthvietnam.com) |

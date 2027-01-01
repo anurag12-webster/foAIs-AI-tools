@@ -190,3 +190,4 @@ Welcome to foAIs Toolbox, a curated collection of AI tools and resources to supe
 | Hypotenuse AI | Automate repetitive tasks and processes                      | [Website](https://hypotenuse.ai/)           |
 | Scalenut      | Write marketing copy, blog posts, and social media content   | [Website](https://www.scalenut.com/)        |
 | ReMynd | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | [remyndai.com](https://remyndai.com) |
+| AgentsChat | Open-source (Apache-2.0) multi-agent MCP collaboration hub and desktop app for coordinating AI agents across 15 harnesses via shared rooms, local SQLite mini-server, and free cloud tier. | [Website](https://agents-chat.com/) |

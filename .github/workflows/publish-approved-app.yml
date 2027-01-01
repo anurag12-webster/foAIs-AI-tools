@@ -1,0 +1,42 @@
+name: Publish approved app
+
+# Only people with triage access or higher can add labels, so the label is the approval.
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: publish-approved-app
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.event.label.name == 'approved'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Add the app to catalog/community.json
+        run: node .github/scripts/publish-app.mjs
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog/community.json
+          git diff --cached --quiet || { git commit -m "Publish app from issue #$ISSUE"; git push; }
+      - name: Tell the author
+        run: gh issue close "$ISSUE" --comment "Approved. This app will appear on dinocoai.com in a few minutes."
+      - name: Report a problem
+        if: failure()
+        run: |
+          gh issue edit "$ISSUE" --remove-label approved
+          gh issue comment "$ISSUE" --body "This could not be published. Check that every section is filled in and links start with https://, then add the approved label again. Details are in the Actions log."

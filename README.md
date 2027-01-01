@@ -166,6 +166,7 @@ Welcome to foAIs Toolbox, a curated collection of AI tools and resources to supe
 | Lumen5        | Convert articles and blog posts into engaging videos         | [Website](https://www.lumen5.com/)          |
 | videos.social | Turn blogs, PDFs, and prompts into editable faceless videos  | [Website](https://videos.social/?utm_source=anurag12-webster-foais-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d) |
 | Magisto       | Create stunning videos with AI-powered editing               | [Website](https://www.magisto.com/)         |
+| MartLLM | One prepaid API key for video, picture, music and speech models, with each request's price shown before it runs; also works from Claude, ChatGPT and Cursor through MCP | [Website](https://martllm.com/?ref=agent:foais) |
 | VReel         | Enhance footage with professional-quality effects            | [Website](https://predis.ai/instagram-reels-maker/) |
 | Moovly        | Create animated videos and multimedia content                | [Website](https://www.moovly.com/)          |
 | Animoto       | Transform photos and video clips into professional videos    | [Website](https://animoto.com/)             |

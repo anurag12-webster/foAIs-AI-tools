@@ -21,17 +21,18 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       ISSUE: ${{ github.event.issue.number }}
+      REASON_FILE: ${{ github.workspace }}/../reason.txt
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Add the app to catalog/community.json
+      - name: Add the app and its screenshots to the catalog
         run: node .github/scripts/publish-app.mjs
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog/community.json
+          git add catalog
           git diff --cached --quiet || { git commit -m "Publish app from issue #$ISSUE"; git push; }
       - name: Tell the author
         run: gh issue close "$ISSUE" --comment "Approved. This app will appear on dinocoai.com in a few minutes."
@@ -39,4 +40,10 @@ jobs:
         if: failure()
         run: |
           gh issue edit "$ISSUE" --remove-label approved
-          gh issue comment "$ISSUE" --body "This could not be published. Check that every section is filled in and links start with https://, then add the approved label again. Details are in the Actions log."
+          {
+            echo "This could not be published yet."
+            if [ -s "$REASON_FILE" ]; then echo; cat "$REASON_FILE"; echo; fi
+            echo
+            echo "Edit the submission to fix it, then a maintainer can add the approved label again."
+          } > "$REASON_FILE.comment"
+          gh issue comment "$ISSUE" --body-file "$REASON_FILE.comment"

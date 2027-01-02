@@ -88,6 +88,7 @@ const entry = {
   usage: text('First steps', 420)
 };
 if (!categories.includes(entry.category)) fail(`"${entry.category}" is not a category.`);
+if (entry.download && !entry.download.startsWith('https:')) fail('"Download" needs to start with https://.');
 for (const key of ['download', 'code']) if (!entry[key]) delete entry[key];
 
 const id = app => `${app.name.toLowerCase().replace(/[^a-z0-9]/g, '')}:${new URL(app.website).hostname.replace(/^www\./, '')}`;
